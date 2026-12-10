@@ -18,7 +18,8 @@
       "duration": 296.829388,
       "audio": "audio/ai-yi-ge-ren-hao-nan.mp3",
       "analysis": "analysis/ai-yi-ge-ren-hao-nan.json",
-      "lyrics": "lyrics/ai-yi-ge-ren-hao-nan.lrc"
+      "lyrics": "lyrics/ai-yi-ge-ren-hao-nan.lrc",
+      "cover": "covers/ai-yi-ge-ren-hao-nan.webp"
     },
     {
       "id": "ba-bei-shang-liu-gei-zi-ji",
@@ -28,7 +29,8 @@
       "duration": 286.850612,
       "audio": "audio/ba-bei-shang-liu-gei-zi-ji.mp3",
       "analysis": "analysis/ba-bei-shang-liu-gei-zi-ji.json",
-      "lyrics": "lyrics/ba-bei-shang-liu-gei-zi-ji.lrc"
+      "lyrics": "lyrics/ba-bei-shang-liu-gei-zi-ji.lrc",
+      "cover": "covers/ba-bei-shang-liu-gei-zi-ji.webp"
     },
     {
       "id": "ba-wang-bie-ji",
@@ -38,7 +40,8 @@
       "duration": 394.370612,
       "audio": "audio/ba-wang-bie-ji.mp3",
       "analysis": "analysis/ba-wang-bie-ji.json",
-      "lyrics": "lyrics/ba-wang-bie-ji.lrc"
+      "lyrics": "lyrics/ba-wang-bie-ji.lrc",
+      "cover": "covers/ba-wang-bie-ji.webp"
     },
     {
       "id": "bai-hua-xiang",
@@ -48,7 +51,8 @@
       "duration": 167.941224,
       "audio": "audio/bai-hua-xiang.mp3",
       "analysis": "analysis/bai-hua-xiang.json",
-      "lyrics": "lyrics/bai-hua-xiang.lrc"
+      "lyrics": "lyrics/bai-hua-xiang.lrc",
+      "cover": "covers/bai-hua-xiang.webp"
     },
     {
       "id": "hou-lai-yu-dao-de-ren",
@@ -58,7 +62,8 @@
       "duration": 239.281633,
       "audio": "audio/hou-lai-yu-dao-de-ren.mp3",
       "analysis": "analysis/hou-lai-yu-dao-de-ren.json",
-      "lyrics": "lyrics/hou-lai-yu-dao-de-ren.lrc"
+      "lyrics": "lyrics/hou-lai-yu-dao-de-ren.lrc",
+      "cover": "covers/hou-lai-yu-dao-de-ren.webp"
     },
     {
       "id": "huang-hun-rnb-luo-ri-wei-xun",
@@ -67,7 +72,8 @@
       "group": "8c318936-7587-423f-9348-1a16faee73a4",
       "duration": 218.383673,
       "audio": "audio/huang-hun-rnb-luo-ri-wei-xun.mp3",
-      "analysis": "analysis/huang-hun-rnb-luo-ri-wei-xun.json"
+      "analysis": "analysis/huang-hun-rnb-luo-ri-wei-xun.json",
+      "cover": "covers/huang-hun-rnb-luo-ri-wei-xun.webp"
     },
     {
       "id": "bie-ku-wo-zui-ai-de-ren",
@@ -77,7 +83,8 @@
       "duration": 212.088163,
       "audio": "audio/bie-ku-wo-zui-ai-de-ren.mp3",
       "analysis": "analysis/bie-ku-wo-zui-ai-de-ren.json",
-      "lyrics": "lyrics/bie-ku-wo-zui-ai-de-ren.lrc"
+      "lyrics": "lyrics/bie-ku-wo-zui-ai-de-ren.lrc",
+      "cover": "covers/bie-ku-wo-zui-ai-de-ren.webp"
     },
     {
       "id": "chan-fu",
@@ -87,7 +94,8 @@
       "duration": 327.601633,
       "audio": "audio/chan-fu.mp3",
       "analysis": "analysis/chan-fu.json",
-      "lyrics": "lyrics/chan-fu.lrc"
+      "lyrics": "lyrics/chan-fu.lrc",
+      "cover": "covers/chan-fu.webp"
     },
     {
       "id": "lv-xing-de-yi-yi",
@@ -97,7 +105,8 @@
       "duration": 244.244898,
       "audio": "audio/lv-xing-de-yi-yi.mp3",
       "analysis": "analysis/lv-xing-de-yi-yi.json",
-      "lyrics": "lyrics/lv-xing-de-yi-yi.lrc"
+      "lyrics": "lyrics/lv-xing-de-yi-yi.lrc",
+      "cover": "covers/lv-xing-de-yi-yi.webp"
     },
     {
       "id": "shi-nian",
@@ -107,7 +116,8 @@
       "duration": 205.453061,
       "audio": "audio/shi-nian.mp3",
       "analysis": "analysis/shi-nian.json",
-      "lyrics": "lyrics/shi-nian.lrc"
+      "lyrics": "lyrics/shi-nian.lrc",
+      "cover": "covers/shi-nian.webp"
     },
     {
       "id": "da-yue-zai-dong-ji",
@@ -117,7 +127,8 @@
       "duration": 231.706122,
       "audio": "audio/da-yue-zai-dong-ji.mp3",
       "analysis": "analysis/da-yue-zai-dong-ji.json",
-      "lyrics": "lyrics/da-yue-zai-dong-ji.lrc"
+      "lyrics": "lyrics/da-yue-zai-dong-ji.lrc",
+      "cover": "covers/da-yue-zai-dong-ji.webp"
     },
     {
       "id": "dao-jian-ru-meng",
@@ -127,7 +138,8 @@
       "duration": 188.238367,
       "audio": "audio/dao-jian-ru-meng.mp3",
       "analysis": "analysis/dao-jian-ru-meng.json",
-      "lyrics": "lyrics/dao-jian-ru-meng.lrc"
+      "lyrics": "lyrics/dao-jian-ru-meng.lrc",
+      "cover": "covers/dao-jian-ru-meng.webp"
     },
     {
       "id": "xi-hai-qing-ge",
@@ -137,7 +149,8 @@
       "duration": 343.196735,
       "audio": "audio/xi-hai-qing-ge.mp3",
       "analysis": "analysis/xi-hai-qing-ge.json",
-      "lyrics": "lyrics/xi-hai-qing-ge.lrc"
+      "lyrics": "lyrics/xi-hai-qing-ge.lrc",
+      "cover": "covers/xi-hai-qing-ge.webp"
     },
     {
       "id": "dian-ge-de-ren",
@@ -147,7 +160,8 @@
       "duration": 197.32898,
       "audio": "audio/dian-ge-de-ren.mp3",
       "analysis": "analysis/dian-ge-de-ren.json",
-      "lyrics": "lyrics/dian-ge-de-ren.lrc"
+      "lyrics": "lyrics/dian-ge-de-ren.lrc",
+      "cover": "covers/dian-ge-de-ren.webp"
     },
     {
       "id": "dong-xiao-jie",
@@ -157,7 +171,8 @@
       "duration": 313.364898,
       "audio": "audio/dong-xiao-jie.mp3",
       "analysis": "analysis/dong-xiao-jie.json",
-      "lyrics": "lyrics/dong-xiao-jie.lrc"
+      "lyrics": "lyrics/dong-xiao-jie.lrc",
+      "cover": "covers/dong-xiao-jie.webp"
     },
     {
       "id": "fan-ren-ge",
@@ -167,7 +182,8 @@
       "duration": 231.706122,
       "audio": "audio/fan-ren-ge.mp3",
       "analysis": "analysis/fan-ren-ge.json",
-      "lyrics": "lyrics/fan-ren-ge.lrc"
+      "lyrics": "lyrics/fan-ren-ge.lrc",
+      "cover": "covers/fan-ren-ge.webp"
     },
     {
       "id": "gen-wo-yi-qi-beng-beng-tiao-tiao",
@@ -177,7 +193,8 @@
       "duration": 195.94449,
       "audio": "audio/gen-wo-yi-qi-beng-beng-tiao-tiao.mp3",
       "analysis": "analysis/gen-wo-yi-qi-beng-beng-tiao-tiao.json",
-      "lyrics": "lyrics/gen-wo-yi-qi-beng-beng-tiao-tiao.lrc"
+      "lyrics": "lyrics/gen-wo-yi-qi-beng-beng-tiao-tiao.lrc",
+      "cover": "covers/gen-wo-yi-qi-beng-beng-tiao-tiao.webp"
     },
     {
       "id": "gu-niang-bie-ku-qi",
@@ -187,7 +204,8 @@
       "duration": 235.650612,
       "audio": "audio/gu-niang-bie-ku-qi.mp3",
       "analysis": "analysis/gu-niang-bie-ku-qi.json",
-      "lyrics": "lyrics/gu-niang-bie-ku-qi.lrc"
+      "lyrics": "lyrics/gu-niang-bie-ku-qi.lrc",
+      "cover": "covers/gu-niang-bie-ku-qi.webp"
     },
     {
       "id": "gu-yong-zhe",
@@ -197,7 +215,8 @@
       "duration": 256.032,
       "audio": "audio/gu-yong-zhe.mp3",
       "analysis": "analysis/gu-yong-zhe.json",
-      "lyrics": "lyrics/gu-yong-zhe.lrc"
+      "lyrics": "lyrics/gu-yong-zhe.lrc",
+      "cover": "covers/gu-yong-zhe.webp"
     },
     {
       "id": "gui-lai-shi-gu-xiang",
@@ -207,7 +226,8 @@
       "duration": 228.04898,
       "audio": "audio/gui-lai-shi-gu-xiang.mp3",
       "analysis": "analysis/gui-lai-shi-gu-xiang.json",
-      "lyrics": "lyrics/gui-lai-shi-gu-xiang.lrc"
+      "lyrics": "lyrics/gui-lai-shi-gu-xiang.lrc",
+      "cover": "covers/gui-lai-shi-gu-xiang.webp"
     },
     {
       "id": "hui-gu-niang",
@@ -217,7 +237,8 @@
       "duration": 307.565714,
       "audio": "audio/hui-gu-niang.mp3",
       "analysis": "analysis/hui-gu-niang.json",
-      "lyrics": "lyrics/hui-gu-niang.lrc"
+      "lyrics": "lyrics/hui-gu-niang.lrc",
+      "cover": "covers/hui-gu-niang.webp"
     },
     {
       "id": "huo-hong-de-sa-ri-lang",
@@ -227,7 +248,8 @@
       "duration": 246.282449,
       "audio": "audio/huo-hong-de-sa-ri-lang.mp3",
       "analysis": "analysis/huo-hong-de-sa-ri-lang.json",
-      "lyrics": "lyrics/huo-hong-de-sa-ri-lang.lrc"
+      "lyrics": "lyrics/huo-hong-de-sa-ri-lang.lrc",
+      "cover": "covers/huo-hong-de-sa-ri-lang.webp"
     },
     {
       "id": "jia-xing-seng",
@@ -237,7 +259,8 @@
       "duration": 297.377959,
       "audio": "audio/jia-xing-seng.mp3",
       "analysis": "analysis/jia-xing-seng.json",
-      "lyrics": "lyrics/jia-xing-seng.lrc"
+      "lyrics": "lyrics/jia-xing-seng.lrc",
+      "cover": "covers/jia-xing-seng.webp"
     },
     {
       "id": "jiang-nan",
@@ -247,7 +270,8 @@
       "duration": 267.964082,
       "audio": "audio/jiang-nan.mp3",
       "analysis": "analysis/jiang-nan.json",
-      "lyrics": "lyrics/jiang-nan.lrc"
+      "lyrics": "lyrics/jiang-nan.lrc",
+      "cover": "covers/jiang-nan.webp"
     },
     {
       "id": "jin-tian-ni-yao-jia-gei-wo",
@@ -257,7 +281,8 @@
       "duration": 272.117551,
       "audio": "audio/jin-tian-ni-yao-jia-gei-wo.mp3",
       "analysis": "analysis/jin-tian-ni-yao-jia-gei-wo.json",
-      "lyrics": "lyrics/jin-tian-ni-yao-jia-gei-wo.lrc"
+      "lyrics": "lyrics/jin-tian-ni-yao-jia-gei-wo.lrc",
+      "cover": "covers/jin-tian-ni-yao-jia-gei-wo.webp"
     },
     {
       "id": "jue-jiang-de-gu-tou-dj",
@@ -267,7 +292,8 @@
       "duration": 140.669388,
       "audio": "audio/jue-jiang-de-gu-tou-dj.mp3",
       "analysis": "analysis/jue-jiang-de-gu-tou-dj.json",
-      "lyrics": "lyrics/jue-jiang-de-gu-tou-dj.lrc"
+      "lyrics": "lyrics/jue-jiang-de-gu-tou-dj.lrc",
+      "cover": "covers/jue-jiang-de-gu-tou-dj.webp"
     },
     {
       "id": "ya-tou-yan-sang-da-shu",
@@ -276,7 +302,8 @@
       "group": "8c318936-7587-423f-9348-1a16faee73a4",
       "duration": 271.229388,
       "audio": "audio/ya-tou-yan-sang-da-shu.mp3",
-      "analysis": "analysis/ya-tou-yan-sang-da-shu.json"
+      "analysis": "analysis/ya-tou-yan-sang-da-shu.json",
+      "cover": "covers/ya-tou-yan-sang-da-shu.webp"
     },
     {
       "id": "gan-xie-xin-katya",
@@ -285,7 +312,151 @@
       "group": "8c318936-7587-423f-9348-1a16faee73a4",
       "duration": 217.103673,
       "audio": "audio/gan-xie-xin-katya.mp3",
-      "analysis": "analysis/gan-xie-xin-katya.json"
+      "analysis": "analysis/gan-xie-xin-katya.json",
+      "cover": "covers/gan-xie-xin-katya.webp"
+    },
+    {
+      "id": "ke-neng",
+      "title": "可能",
+      "artist": "程响",
+      "group": "classics",
+      "duration": 218.044082,
+      "audio": "audio/ke-neng.mp3",
+      "analysis": "analysis/ke-neng.json",
+      "lyrics": "lyrics/ke-neng.lrc",
+      "cover": "covers/ke-neng.webp"
+    },
+    {
+      "id": "kuai-le-chong-bai",
+      "title": "快乐崇拜",
+      "artist": "潘玮柏 & 张韶涵",
+      "group": "classics",
+      "duration": 207.072653,
+      "audio": "audio/kuai-le-chong-bai.mp3",
+      "analysis": "analysis/kuai-le-chong-bai.json",
+      "lyrics": "lyrics/kuai-le-chong-bai.lrc",
+      "cover": "covers/kuai-le-chong-bai.webp"
+    },
+    {
+      "id": "li-bie-kai-chu-hua",
+      "title": "离别开出花",
+      "artist": "就是南方凯",
+      "group": "classics",
+      "duration": 230.736,
+      "audio": "audio/li-bie-kai-chu-hua.mp3",
+      "analysis": "analysis/li-bie-kai-chu-hua.json",
+      "lyrics": "lyrics/li-bie-kai-chu-hua.lrc",
+      "cover": "covers/li-bie-kai-chu-hua.webp"
+    },
+    {
+      "id": "li-bai",
+      "title": "李白",
+      "artist": "李荣浩",
+      "group": "classics",
+      "duration": 273.475918,
+      "audio": "audio/li-bai.mp3",
+      "analysis": "analysis/li-bai.json",
+      "lyrics": "lyrics/li-bai.lrc",
+      "cover": "covers/li-bai.webp"
+    },
+    {
+      "id": "li-xiang-san-xun",
+      "title": "理想三旬",
+      "artist": "陈鸿宇",
+      "group": "classics",
+      "duration": 210.860408,
+      "audio": "audio/li-xiang-san-xun.mp3",
+      "analysis": "analysis/li-xiang-san-xun.json",
+      "lyrics": "lyrics/li-xiang-san-xun.lrc",
+      "cover": "covers/li-xiang-san-xun.webp"
+    },
+    {
+      "id": "lian-qu-1990-live",
+      "title": "恋曲1990（Live）",
+      "artist": "罗大佑 & 孙德利 & 杨晨晖 & 石帅",
+      "group": "classics",
+      "duration": 243.40898,
+      "audio": "audio/lian-qu-1990-live.mp3",
+      "analysis": "analysis/lian-qu-1990-live.json",
+      "lyrics": "lyrics/lian-qu-1990-live.lrc",
+      "cover": "covers/lian-qu-1990-live.webp"
+    },
+    {
+      "id": "shao-nian-meng-ran",
+      "title": "少年",
+      "artist": "梦然",
+      "group": "classics",
+      "duration": 237.270204,
+      "audio": "audio/shao-nian-meng-ran.mp3",
+      "analysis": "analysis/shao-nian-meng-ran.json",
+      "lyrics": "lyrics/shao-nian-meng-ran.lrc",
+      "cover": "covers/shao-nian-meng-ran.webp"
+    },
+    {
+      "id": "ming-zhong-zhu-ding",
+      "title": "命中注定",
+      "artist": "庾澄庆",
+      "group": "classics",
+      "duration": 227.73551,
+      "audio": "audio/ming-zhong-zhu-ding.mp3",
+      "analysis": "analysis/ming-zhong-zhu-ding.json",
+      "lyrics": "lyrics/ming-zhong-zhu-ding.lrc",
+      "cover": "covers/ming-zhong-zhu-ding.webp"
+    },
+    {
+      "id": "nan-shan-nan",
+      "title": "南山南",
+      "artist": "马頔",
+      "group": "classics",
+      "duration": 325.041633,
+      "audio": "audio/nan-shan-nan.mp3",
+      "analysis": "analysis/nan-shan-nan.json",
+      "lyrics": "lyrics/nan-shan-nan.lrc",
+      "cover": "covers/nan-shan-nan.webp"
+    },
+    {
+      "id": "ni-de-yang-zi",
+      "title": "你的样子",
+      "artist": "林志炫",
+      "group": "classics",
+      "duration": 263.862857,
+      "audio": "audio/ni-de-yang-zi.mp3",
+      "analysis": "analysis/ni-de-yang-zi.json",
+      "lyrics": "lyrics/ni-de-yang-zi.lrc",
+      "cover": "covers/ni-de-yang-zi.webp"
+    },
+    {
+      "id": "ni-kan-dao-de-wo",
+      "title": "你看到的我",
+      "artist": "黄勇 & 任书怀",
+      "group": "classics",
+      "duration": 230.635102,
+      "audio": "audio/ni-kan-dao-de-wo.mp3",
+      "analysis": "analysis/ni-kan-dao-de-wo.json",
+      "lyrics": "lyrics/ni-kan-dao-de-wo.lrc",
+      "cover": "covers/ni-kan-dao-de-wo.webp"
+    },
+    {
+      "id": "ni-liu-cheng-he",
+      "title": "逆流成河（经典版）",
+      "artist": "洋澜一",
+      "group": "classics",
+      "duration": 124.943673,
+      "audio": "audio/ni-liu-cheng-he.mp3",
+      "analysis": "analysis/ni-liu-cheng-he.json",
+      "lyrics": "lyrics/ni-liu-cheng-he.lrc",
+      "cover": "covers/ni-liu-cheng-he.webp"
+    },
+    {
+      "id": "nian-qing-shi-dai-live",
+      "title": "年轻时代（Live）",
+      "artist": "郑智化",
+      "group": "classics",
+      "duration": 192.783673,
+      "audio": "audio/nian-qing-shi-dai-live.mp3",
+      "analysis": "analysis/nian-qing-shi-dai-live.json",
+      "lyrics": "lyrics/nian-qing-shi-dai-live.lrc",
+      "cover": "covers/nian-qing-shi-dai-live.webp"
     }
   ]
 }
