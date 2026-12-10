@@ -1,0 +1,291 @@
+{
+  "groups": [
+    {
+      "id": "classics",
+      "name": "经典华语"
+    },
+    {
+      "id": "8c318936-7587-423f-9348-1a16faee73a4",
+      "name": "燕子"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "ai-yi-ge-ren-hao-nan",
+      "title": "爱一个人好难",
+      "artist": "苏永康",
+      "group": "classics",
+      "duration": 296.829388,
+      "audio": "audio/ai-yi-ge-ren-hao-nan.mp3",
+      "analysis": "analysis/ai-yi-ge-ren-hao-nan.json",
+      "lyrics": "lyrics/ai-yi-ge-ren-hao-nan.lrc"
+    },
+    {
+      "id": "ba-bei-shang-liu-gei-zi-ji",
+      "title": "把悲伤留给自己",
+      "artist": "赵鹏",
+      "group": "classics",
+      "duration": 286.850612,
+      "audio": "audio/ba-bei-shang-liu-gei-zi-ji.mp3",
+      "analysis": "analysis/ba-bei-shang-liu-gei-zi-ji.json",
+      "lyrics": "lyrics/ba-bei-shang-liu-gei-zi-ji.lrc"
+    },
+    {
+      "id": "ba-wang-bie-ji",
+      "title": "霸王别姬",
+      "artist": "屠洪刚",
+      "group": "classics",
+      "duration": 394.370612,
+      "audio": "audio/ba-wang-bie-ji.mp3",
+      "analysis": "analysis/ba-wang-bie-ji.json",
+      "lyrics": "lyrics/ba-wang-bie-ji.lrc"
+    },
+    {
+      "id": "bai-hua-xiang",
+      "title": "百花香",
+      "artist": "魏新雨",
+      "group": "classics",
+      "duration": 167.941224,
+      "audio": "audio/bai-hua-xiang.mp3",
+      "analysis": "analysis/bai-hua-xiang.json",
+      "lyrics": "lyrics/bai-hua-xiang.lrc"
+    },
+    {
+      "id": "hou-lai-yu-dao-de-ren",
+      "title": "后来遇到的人",
+      "artist": "侯泽润",
+      "group": "8c318936-7587-423f-9348-1a16faee73a4",
+      "duration": 239.281633,
+      "audio": "audio/hou-lai-yu-dao-de-ren.mp3",
+      "analysis": "analysis/hou-lai-yu-dao-de-ren.json",
+      "lyrics": "lyrics/hou-lai-yu-dao-de-ren.lrc"
+    },
+    {
+      "id": "huang-hun-rnb-luo-ri-wei-xun",
+      "title": "黄昏（纵然青丝如霜）（R&B版）",
+      "artist": "落日微醺",
+      "group": "8c318936-7587-423f-9348-1a16faee73a4",
+      "duration": 218.383673,
+      "audio": "audio/huang-hun-rnb-luo-ri-wei-xun.mp3",
+      "analysis": "analysis/huang-hun-rnb-luo-ri-wei-xun.json"
+    },
+    {
+      "id": "bie-ku-wo-zui-ai-de-ren",
+      "title": "别哭我最爱的人",
+      "artist": "郑智化",
+      "group": "classics",
+      "duration": 212.088163,
+      "audio": "audio/bie-ku-wo-zui-ai-de-ren.mp3",
+      "analysis": "analysis/bie-ku-wo-zui-ai-de-ren.json",
+      "lyrics": "lyrics/bie-ku-wo-zui-ai-de-ren.lrc"
+    },
+    {
+      "id": "chan-fu",
+      "title": "搀扶",
+      "artist": "马健涛",
+      "group": "classics",
+      "duration": 327.601633,
+      "audio": "audio/chan-fu.mp3",
+      "analysis": "analysis/chan-fu.json",
+      "lyrics": "lyrics/chan-fu.lrc"
+    },
+    {
+      "id": "lv-xing-de-yi-yi",
+      "title": "旅行的意义",
+      "artist": "陈绮贞",
+      "group": "classics",
+      "duration": 244.244898,
+      "audio": "audio/lv-xing-de-yi-yi.mp3",
+      "analysis": "analysis/lv-xing-de-yi-yi.json",
+      "lyrics": "lyrics/lv-xing-de-yi-yi.lrc"
+    },
+    {
+      "id": "shi-nian",
+      "title": "十年",
+      "artist": "陈奕迅",
+      "group": "classics",
+      "duration": 205.453061,
+      "audio": "audio/shi-nian.mp3",
+      "analysis": "analysis/shi-nian.json",
+      "lyrics": "lyrics/shi-nian.lrc"
+    },
+    {
+      "id": "da-yue-zai-dong-ji",
+      "title": "大约在冬季",
+      "artist": "齐秦",
+      "group": "classics",
+      "duration": 231.706122,
+      "audio": "audio/da-yue-zai-dong-ji.mp3",
+      "analysis": "analysis/da-yue-zai-dong-ji.json",
+      "lyrics": "lyrics/da-yue-zai-dong-ji.lrc"
+    },
+    {
+      "id": "dao-jian-ru-meng",
+      "title": "刀剑如梦",
+      "artist": "周华健",
+      "group": "classics",
+      "duration": 188.238367,
+      "audio": "audio/dao-jian-ru-meng.mp3",
+      "analysis": "analysis/dao-jian-ru-meng.json",
+      "lyrics": "lyrics/dao-jian-ru-meng.lrc"
+    },
+    {
+      "id": "xi-hai-qing-ge",
+      "title": "西海情歌",
+      "artist": "刀郎",
+      "group": "classics",
+      "duration": 343.196735,
+      "audio": "audio/xi-hai-qing-ge.mp3",
+      "analysis": "analysis/xi-hai-qing-ge.json",
+      "lyrics": "lyrics/xi-hai-qing-ge.lrc"
+    },
+    {
+      "id": "dian-ge-de-ren",
+      "title": "点歌的人",
+      "artist": "海来阿木",
+      "group": "classics",
+      "duration": 197.32898,
+      "audio": "audio/dian-ge-de-ren.mp3",
+      "analysis": "analysis/dian-ge-de-ren.json",
+      "lyrics": "lyrics/dian-ge-de-ren.lrc"
+    },
+    {
+      "id": "dong-xiao-jie",
+      "title": "董小姐",
+      "artist": "宋冬野",
+      "group": "classics",
+      "duration": 313.364898,
+      "audio": "audio/dong-xiao-jie.mp3",
+      "analysis": "analysis/dong-xiao-jie.json",
+      "lyrics": "lyrics/dong-xiao-jie.lrc"
+    },
+    {
+      "id": "fan-ren-ge",
+      "title": "凡人歌",
+      "artist": "李宗盛",
+      "group": "classics",
+      "duration": 231.706122,
+      "audio": "audio/fan-ren-ge.mp3",
+      "analysis": "analysis/fan-ren-ge.json",
+      "lyrics": "lyrics/fan-ren-ge.lrc"
+    },
+    {
+      "id": "gen-wo-yi-qi-beng-beng-tiao-tiao",
+      "title": "跟我一起蹦蹦跳跳（童声版）",
+      "artist": "哈基咪",
+      "group": "classics",
+      "duration": 195.94449,
+      "audio": "audio/gen-wo-yi-qi-beng-beng-tiao-tiao.mp3",
+      "analysis": "analysis/gen-wo-yi-qi-beng-beng-tiao-tiao.json",
+      "lyrics": "lyrics/gen-wo-yi-qi-beng-beng-tiao-tiao.lrc"
+    },
+    {
+      "id": "gu-niang-bie-ku-qi",
+      "title": "姑娘别哭泣",
+      "artist": "柯柯柯啊",
+      "group": "classics",
+      "duration": 235.650612,
+      "audio": "audio/gu-niang-bie-ku-qi.mp3",
+      "analysis": "analysis/gu-niang-bie-ku-qi.json",
+      "lyrics": "lyrics/gu-niang-bie-ku-qi.lrc"
+    },
+    {
+      "id": "gu-yong-zhe",
+      "title": "孤勇者",
+      "artist": "陈奕迅",
+      "group": "classics",
+      "duration": 256.032,
+      "audio": "audio/gu-yong-zhe.mp3",
+      "analysis": "analysis/gu-yong-zhe.json",
+      "lyrics": "lyrics/gu-yong-zhe.lrc"
+    },
+    {
+      "id": "gui-lai-shi-gu-xiang",
+      "title": "归来是故乡",
+      "artist": "亦伊",
+      "group": "classics",
+      "duration": 228.04898,
+      "audio": "audio/gui-lai-shi-gu-xiang.mp3",
+      "analysis": "analysis/gui-lai-shi-gu-xiang.json",
+      "lyrics": "lyrics/gui-lai-shi-gu-xiang.lrc"
+    },
+    {
+      "id": "hui-gu-niang",
+      "title": "灰姑娘",
+      "artist": "郑钧",
+      "group": "classics",
+      "duration": 307.565714,
+      "audio": "audio/hui-gu-niang.mp3",
+      "analysis": "analysis/hui-gu-niang.json",
+      "lyrics": "lyrics/hui-gu-niang.lrc"
+    },
+    {
+      "id": "huo-hong-de-sa-ri-lang",
+      "title": "火红的萨日朗",
+      "artist": "乌兰托娅",
+      "group": "classics",
+      "duration": 246.282449,
+      "audio": "audio/huo-hong-de-sa-ri-lang.mp3",
+      "analysis": "analysis/huo-hong-de-sa-ri-lang.json",
+      "lyrics": "lyrics/huo-hong-de-sa-ri-lang.lrc"
+    },
+    {
+      "id": "jia-xing-seng",
+      "title": "假行僧",
+      "artist": "崔健",
+      "group": "classics",
+      "duration": 297.377959,
+      "audio": "audio/jia-xing-seng.mp3",
+      "analysis": "analysis/jia-xing-seng.json",
+      "lyrics": "lyrics/jia-xing-seng.lrc"
+    },
+    {
+      "id": "jiang-nan",
+      "title": "江南",
+      "artist": "林俊杰",
+      "group": "classics",
+      "duration": 267.964082,
+      "audio": "audio/jiang-nan.mp3",
+      "analysis": "analysis/jiang-nan.json",
+      "lyrics": "lyrics/jiang-nan.lrc"
+    },
+    {
+      "id": "jin-tian-ni-yao-jia-gei-wo",
+      "title": "今天你要嫁给我",
+      "artist": "陶喆 & 蔡依林",
+      "group": "classics",
+      "duration": 272.117551,
+      "audio": "audio/jin-tian-ni-yao-jia-gei-wo.mp3",
+      "analysis": "analysis/jin-tian-ni-yao-jia-gei-wo.json",
+      "lyrics": "lyrics/jin-tian-ni-yao-jia-gei-wo.lrc"
+    },
+    {
+      "id": "jue-jiang-de-gu-tou-dj",
+      "title": "倔强的骨头（DJ版）",
+      "artist": "小梁的",
+      "group": "classics",
+      "duration": 140.669388,
+      "audio": "audio/jue-jiang-de-gu-tou-dj.mp3",
+      "analysis": "analysis/jue-jiang-de-gu-tou-dj.json",
+      "lyrics": "lyrics/jue-jiang-de-gu-tou-dj.lrc"
+    },
+    {
+      "id": "ya-tou-yan-sang-da-shu",
+      "title": "丫头（重要的是我会爱你的）",
+      "artist": "烟嗓大叔",
+      "group": "8c318936-7587-423f-9348-1a16faee73a4",
+      "duration": 271.229388,
+      "audio": "audio/ya-tou-yan-sang-da-shu.mp3",
+      "analysis": "analysis/ya-tou-yan-sang-da-shu.json"
+    },
+    {
+      "id": "gan-xie-xin-katya",
+      "title": "感谢信",
+      "artist": "卡捷琳娜（Katya）",
+      "group": "8c318936-7587-423f-9348-1a16faee73a4",
+      "duration": 217.103673,
+      "audio": "audio/gan-xie-xin-katya.mp3",
+      "analysis": "analysis/gan-xie-xin-katya.json"
+    }
+  ]
+}
