@@ -73,6 +73,7 @@
       "duration": 218.383673,
       "audio": "audio/huang-hun-rnb-luo-ri-wei-xun.mp3",
       "analysis": "analysis/huang-hun-rnb-luo-ri-wei-xun.json",
+      "lyrics": "lyrics/huang-hun-rnb-luo-ri-wei-xun.lrc",
       "cover": "covers/huang-hun-rnb-luo-ri-wei-xun.webp"
     },
     {
@@ -303,7 +304,8 @@
       "duration": 271.229388,
       "audio": "audio/ya-tou-yan-sang-da-shu.mp3",
       "analysis": "analysis/ya-tou-yan-sang-da-shu.json",
-      "cover": "covers/ya-tou-yan-sang-da-shu.webp"
+      "cover": "covers/ya-tou-yan-sang-da-shu.webp",
+      "lyrics": "lyrics/ya-tou-yan-sang-da-shu.lrc"
     },
     {
       "id": "gan-xie-xin-katya",
@@ -313,7 +315,8 @@
       "duration": 217.103673,
       "audio": "audio/gan-xie-xin-katya.mp3",
       "analysis": "analysis/gan-xie-xin-katya.json",
-      "cover": "covers/gan-xie-xin-katya.webp"
+      "cover": "covers/gan-xie-xin-katya.webp",
+      "lyrics": "lyrics/gan-xie-xin-katya.lrc"
     },
     {
       "id": "ke-neng",
@@ -457,6 +460,569 @@
       "analysis": "analysis/nian-qing-shi-dai-live.json",
       "lyrics": "lyrics/nian-qing-shi-dai-live.lrc",
       "cover": "covers/nian-qing-shi-dai-live.webp"
+    },
+    {
+      "id": "local-36f4733507ff16e4623eb0d9",
+      "title": "海阔天空",
+      "artist": "BEYOND",
+      "group": "",
+      "duration": 324.858776,
+      "audio": "audio/local-36f4733507ff16e4623eb0d9.mp3",
+      "analysis": "analysis/local-36f4733507ff16e4623eb0d9.json",
+      "lyrics": "lyrics/local-36f4733507ff16e4623eb0d9.lrc"
+    },
+    {
+      "id": "local-cddc1cf69217d2a24a89d112",
+      "title": "光辉岁月(国)",
+      "artist": "Beyond",
+      "group": "",
+      "duration": 301.531429,
+      "audio": "audio/local-cddc1cf69217d2a24a89d112.mp3",
+      "analysis": "analysis/local-cddc1cf69217d2a24a89d112.json",
+      "lyrics": "lyrics/local-cddc1cf69217d2a24a89d112.lrc"
+    },
+    {
+      "id": "local-afe2d821bc776e768201cb42",
+      "title": "Yesterday Once More",
+      "artist": "Carpenters",
+      "group": "",
+      "duration": 240.378776,
+      "audio": "audio/local-afe2d821bc776e768201cb42.mp3",
+      "analysis": "analysis/local-afe2d821bc776e768201cb42.json",
+      "lyrics": "lyrics/local-afe2d821bc776e768201cb42.lrc"
+    },
+    {
+      "id": "local-b9b4c764c0406958021a07a6",
+      "title": "七月上",
+      "artist": "Jam",
+      "group": "",
+      "duration": 188.133878,
+      "audio": "audio/local-b9b4c764c0406958021a07a6.mp3",
+      "analysis": "analysis/local-b9b4c764c0406958021a07a6.json",
+      "lyrics": "lyrics/local-b9b4c764c0406958021a07a6.lrc"
+    },
+    {
+      "id": "local-b77d2442c2cf67eec796b5ab",
+      "title": "Take Me to Your Heart",
+      "artist": "",
+      "group": "",
+      "duration": 240.666122,
+      "audio": "audio/local-b77d2442c2cf67eec796b5ab.mp3",
+      "analysis": "analysis/local-b77d2442c2cf67eec796b5ab.json",
+      "lyrics": "lyrics/local-b77d2442c2cf67eec796b5ab.lrc"
+    },
+    {
+      "id": "local-376d7bf7afa2903dc84e6f28",
+      "title": "伤心太平洋",
+      "artist": "任贤齐",
+      "group": "",
+      "duration": 268.277551,
+      "audio": "audio/local-376d7bf7afa2903dc84e6f28.mp3",
+      "analysis": "analysis/local-376d7bf7afa2903dc84e6f28.json",
+      "lyrics": "lyrics/local-376d7bf7afa2903dc84e6f28.lrc"
+    },
+    {
+      "id": "local-40917131fced99a7817b80a8",
+      "title": "特别的爱给特别的你",
+      "artist": "伍思凯",
+      "group": "",
+      "duration": 299.075918,
+      "audio": "audio/local-40917131fced99a7817b80a8.mp3",
+      "analysis": "analysis/local-40917131fced99a7817b80a8.json",
+      "lyrics": "lyrics/local-40917131fced99a7817b80a8.lrc"
+    },
+    {
+      "id": "local-f90f9124aa3aadbe494e7998",
+      "title": "三两三",
+      "artist": "凌丰",
+      "group": "",
+      "duration": 180.636735,
+      "audio": "audio/local-f90f9124aa3aadbe494e7998.mp3",
+      "analysis": "analysis/local-f90f9124aa3aadbe494e7998.json",
+      "lyrics": "lyrics/local-f90f9124aa3aadbe494e7998.lrc"
+    },
+    {
+      "id": "local-8193e544c9d47d07593ade7b",
+      "title": "我乃哪吒三太子",
+      "artist": "吕艳婷/瀚墨",
+      "group": "",
+      "duration": 192.156735,
+      "audio": "audio/local-8193e544c9d47d07593ade7b.mp3",
+      "analysis": "analysis/local-8193e544c9d47d07593ade7b.json",
+      "lyrics": "lyrics/local-8193e544c9d47d07593ade7b.lrc"
+    },
+    {
+      "id": "local-907eef80b7d7d9dfaede2b26",
+      "title": "黄昏",
+      "artist": "周传雄",
+      "group": "",
+      "duration": 343.875918,
+      "audio": "audio/local-907eef80b7d7d9dfaede2b26.mp3",
+      "analysis": "analysis/local-907eef80b7d7d9dfaede2b26.json",
+      "lyrics": "lyrics/local-907eef80b7d7d9dfaede2b26.lrc"
+    },
+    {
+      "id": "local-bf7fccc557be40e1b1ec6be4",
+      "title": "我的心太乱",
+      "artist": "周传雄",
+      "group": "",
+      "duration": 293.955918,
+      "audio": "audio/local-bf7fccc557be40e1b1ec6be4.mp3",
+      "analysis": "analysis/local-bf7fccc557be40e1b1ec6be4.json",
+      "lyrics": "lyrics/local-bf7fccc557be40e1b1ec6be4.lrc"
+    },
+    {
+      "id": "local-890d586866c185d433d9f13e",
+      "title": "青花",
+      "artist": "周传雄",
+      "group": "",
+      "duration": 297.534694,
+      "audio": "audio/local-890d586866c185d433d9f13e.mp3",
+      "analysis": "analysis/local-890d586866c185d433d9f13e.json",
+      "lyrics": "lyrics/local-890d586866c185d433d9f13e.lrc"
+    },
+    {
+      "id": "local-63aab57a2bc4bca647c78b70",
+      "title": "听妈妈的话",
+      "artist": "周杰伦",
+      "group": "",
+      "duration": 265.613061,
+      "audio": "audio/local-63aab57a2bc4bca647c78b70.mp3",
+      "analysis": "analysis/local-63aab57a2bc4bca647c78b70.json",
+      "lyrics": "lyrics/local-63aab57a2bc4bca647c78b70.lrc"
+    },
+    {
+      "id": "local-465ce9a3fdc309593e2d3762",
+      "title": "枫",
+      "artist": "周杰伦",
+      "group": "",
+      "duration": 277.342041,
+      "audio": "audio/local-465ce9a3fdc309593e2d3762.mp3",
+      "analysis": "analysis/local-465ce9a3fdc309593e2d3762.json",
+      "lyrics": "lyrics/local-465ce9a3fdc309593e2d3762.lrc"
+    },
+    {
+      "id": "local-b41707ec7d3121b61b1361a7",
+      "title": "我们不一样",
+      "artist": "大壮",
+      "group": "",
+      "duration": 270.889796,
+      "audio": "audio/local-b41707ec7d3121b61b1361a7.mp3",
+      "analysis": "analysis/local-b41707ec7d3121b61b1361a7.json",
+      "lyrics": "lyrics/local-b41707ec7d3121b61b1361a7.lrc"
+    },
+    {
+      "id": "local-215ada8dbf194762c6b34c72",
+      "title": "阳光彩虹小白马",
+      "artist": "大张伟",
+      "group": "",
+      "duration": 226.298776,
+      "audio": "audio/local-215ada8dbf194762c6b34c72.mp3",
+      "analysis": "analysis/local-215ada8dbf194762c6b34c72.json",
+      "lyrics": "lyrics/local-215ada8dbf194762c6b34c72.lrc"
+    },
+    {
+      "id": "local-e941fd77b13c64c65c958a8a",
+      "title": "朋友别哭(经典回忆版)",
+      "artist": "姜育恒",
+      "group": "",
+      "duration": 245.315918,
+      "audio": "audio/local-e941fd77b13c64c65c958a8a.mp3",
+      "analysis": "analysis/local-e941fd77b13c64c65c958a8a.json",
+      "lyrics": "lyrics/local-e941fd77b13c64c65c958a8a.lrc"
+    },
+    {
+      "id": "local-762c3c5a16a80f7fe93dfe1e",
+      "title": "听闻远方有你",
+      "artist": "孙茹雪",
+      "group": "",
+      "duration": 263.941224,
+      "audio": "audio/local-762c3c5a16a80f7fe93dfe1e.mp3",
+      "analysis": "analysis/local-762c3c5a16a80f7fe93dfe1e.json",
+      "lyrics": "lyrics/local-762c3c5a16a80f7fe93dfe1e.lrc"
+    },
+    {
+      "id": "local-a0b48567b11dc84bdda0b957",
+      "title": "曲中人",
+      "artist": "安儿陈",
+      "group": "",
+      "duration": 222.197551,
+      "audio": "audio/local-a0b48567b11dc84bdda0b957.mp3",
+      "analysis": "analysis/local-a0b48567b11dc84bdda0b957.json",
+      "lyrics": "lyrics/local-a0b48567b11dc84bdda0b957.lrc"
+    },
+    {
+      "id": "local-64a90fa54961b69dd36f9e6c",
+      "title": "最远的你是我最近的爱",
+      "artist": "岩贵",
+      "group": "",
+      "duration": 193.824,
+      "audio": "audio/local-64a90fa54961b69dd36f9e6c.mp3",
+      "analysis": "analysis/local-64a90fa54961b69dd36f9e6c.json",
+      "cover": "covers/local-64a90fa54961b69dd36f9e6c.webp",
+      "lyrics": "lyrics/local-64a90fa54961b69dd36f9e6c.lrc"
+    },
+    {
+      "id": "local-f42c617ad66703f6c888781e",
+      "title": "新长征路上的摇滚",
+      "artist": "崔健",
+      "group": "",
+      "duration": 281.861224,
+      "audio": "audio/local-f42c617ad66703f6c888781e.mp3",
+      "analysis": "analysis/local-f42c617ad66703f6c888781e.json",
+      "lyrics": "lyrics/local-f42c617ad66703f6c888781e.lrc"
+    },
+    {
+      "id": "local-392cacafc9d4f98be00b4a64",
+      "title": "以后的以后",
+      "artist": "庄心妍",
+      "group": "",
+      "duration": 298.396735,
+      "audio": "audio/local-392cacafc9d4f98be00b4a64.mp3",
+      "analysis": "analysis/local-392cacafc9d4f98be00b4a64.json",
+      "lyrics": "lyrics/local-392cacafc9d4f98be00b4a64.lrc"
+    },
+    {
+      "id": "local-0d9d25e42c19fc95dedbace9",
+      "title": "平凡日子里的挣扎(治愈版)",
+      "artist": "曾抖抖",
+      "group": "",
+      "duration": 193.044898,
+      "audio": "audio/local-0d9d25e42c19fc95dedbace9.mp3",
+      "analysis": "analysis/local-0d9d25e42c19fc95dedbace9.json",
+      "lyrics": "lyrics/local-0d9d25e42c19fc95dedbace9.lrc"
+    },
+    {
+      "id": "local-9ca39b050aa5e8695d56eb8e",
+      "title": "送别",
+      "artist": "朴树",
+      "group": "",
+      "duration": 168.228571,
+      "audio": "audio/local-9ca39b050aa5e8695d56eb8e.mp3",
+      "analysis": "analysis/local-9ca39b050aa5e8695d56eb8e.json",
+      "lyrics": "lyrics/local-9ca39b050aa5e8695d56eb8e.lrc"
+    },
+    {
+      "id": "local-4698e86e61cfc86414d995e1",
+      "title": "朋友的酒",
+      "artist": "李晓杰",
+      "group": "",
+      "duration": 261.720816,
+      "audio": "audio/local-4698e86e61cfc86414d995e1.mp3",
+      "analysis": "analysis/local-4698e86e61cfc86414d995e1.json",
+      "lyrics": "lyrics/local-4698e86e61cfc86414d995e1.lrc"
+    },
+    {
+      "id": "local-1e10d6757a26ceea02ba16cc",
+      "title": "勇气",
+      "artist": "梁静茹",
+      "group": "",
+      "duration": 239.333878,
+      "audio": "audio/local-1e10d6757a26ceea02ba16cc.mp3",
+      "analysis": "analysis/local-1e10d6757a26ceea02ba16cc.json",
+      "lyrics": "lyrics/local-1e10d6757a26ceea02ba16cc.lrc"
+    },
+    {
+      "id": "local-74bf4cf92dbb085f8e7d943f",
+      "title": "像我这样的人",
+      "artist": "毛不易",
+      "group": "",
+      "duration": 207.516735,
+      "audio": "audio/local-74bf4cf92dbb085f8e7d943f.mp3",
+      "analysis": "analysis/local-74bf4cf92dbb085f8e7d943f.json",
+      "cover": "covers/local-74bf4cf92dbb085f8e7d943f.webp",
+      "lyrics": "lyrics/local-74bf4cf92dbb085f8e7d943f.lrc"
+    },
+    {
+      "id": "local-329eca6c8e7cf1f5ea41d57d",
+      "title": "一路生花",
+      "artist": "温奕心",
+      "group": "",
+      "duration": 256.287347,
+      "audio": "audio/local-329eca6c8e7cf1f5ea41d57d.mp3",
+      "analysis": "analysis/local-329eca6c8e7cf1f5ea41d57d.json",
+      "lyrics": "lyrics/local-329eca6c8e7cf1f5ea41d57d.lrc"
+    },
+    {
+      "id": "local-e41857be40602a75ed978ae3",
+      "title": "前世纸短情长 (今生再爱一场)",
+      "artist": "烟嗓船长",
+      "group": "",
+      "duration": 213.159184,
+      "audio": "audio/local-e41857be40602a75ed978ae3.mp3",
+      "analysis": "analysis/local-e41857be40602a75ed978ae3.json",
+      "lyrics": "lyrics/local-e41857be40602a75ed978ae3.lrc"
+    },
+    {
+      "id": "local-e2556cf138f271f74f92c7ac",
+      "title": "一场游戏一场梦",
+      "artist": "王杰",
+      "group": "",
+      "duration": 257.410612,
+      "audio": "audio/local-e2556cf138f271f74f92c7ac.mp3",
+      "analysis": "analysis/local-e2556cf138f271f74f92c7ac.json",
+      "cover": "covers/local-e2556cf138f271f74f92c7ac.webp",
+      "lyrics": "lyrics/local-e2556cf138f271f74f92c7ac.lrc"
+    },
+    {
+      "id": "local-595cd7c233c65197334766ac",
+      "title": "送亲",
+      "artist": "王琪",
+      "group": "",
+      "duration": 354.481633,
+      "audio": "audio/local-595cd7c233c65197334766ac.mp3",
+      "analysis": "analysis/local-595cd7c233c65197334766ac.json",
+      "lyrics": "lyrics/local-595cd7c233c65197334766ac.lrc"
+    },
+    {
+      "id": "local-ec97fa044e2b33a0d787a1a7",
+      "title": "后来的后来",
+      "artist": "田园",
+      "group": "",
+      "duration": 267.023673,
+      "audio": "audio/local-ec97fa044e2b33a0d787a1a7.mp3",
+      "analysis": "analysis/local-ec97fa044e2b33a0d787a1a7.json",
+      "lyrics": "lyrics/local-ec97fa044e2b33a0d787a1a7.lrc"
+    },
+    {
+      "id": "local-868fc25981c8d91724a475b0",
+      "title": "云底人间",
+      "artist": "程响",
+      "group": "",
+      "duration": 173.688163,
+      "audio": "audio/local-868fc25981c8d91724a475b0.mp3",
+      "analysis": "analysis/local-868fc25981c8d91724a475b0.json",
+      "lyrics": "lyrics/local-868fc25981c8d91724a475b0.lrc"
+    },
+    {
+      "id": "local-936d06c4233063e429f4e0eb",
+      "title": "是否",
+      "artist": "程响",
+      "group": "",
+      "duration": 221.753469,
+      "audio": "audio/local-936d06c4233063e429f4e0eb.mp3",
+      "analysis": "analysis/local-936d06c4233063e429f4e0eb.json",
+      "lyrics": "lyrics/local-936d06c4233063e429f4e0eb.lrc"
+    },
+    {
+      "id": "local-ac310acd9a363d45d8b53e3f",
+      "title": "人间烟火",
+      "artist": "程响",
+      "group": "",
+      "duration": 232.986122,
+      "audio": "audio/local-ac310acd9a363d45d8b53e3f.mp3",
+      "analysis": "analysis/local-ac310acd9a363d45d8b53e3f.json",
+      "lyrics": "lyrics/local-ac310acd9a363d45d8b53e3f.lrc"
+    },
+    {
+      "id": "local-478b03497077a3dfc99e6937",
+      "title": "驼铃",
+      "artist": "红色经典",
+      "group": "",
+      "duration": 311.588571,
+      "audio": "audio/local-478b03497077a3dfc99e6937.mp3",
+      "analysis": "analysis/local-478b03497077a3dfc99e6937.json",
+      "lyrics": "lyrics/local-478b03497077a3dfc99e6937.lrc"
+    },
+    {
+      "id": "local-30a65aeb244e881c4626045d",
+      "title": "童年",
+      "artist": "罗大佑",
+      "group": "",
+      "duration": 235.023673,
+      "audio": "audio/local-30a65aeb244e881c4626045d.mp3",
+      "analysis": "analysis/local-30a65aeb244e881c4626045d.json",
+      "lyrics": "lyrics/local-30a65aeb244e881c4626045d.lrc"
+    },
+    {
+      "id": "local-e1802f6cf5ccafa99f8f9b52",
+      "title": "同桌的你",
+      "artist": "老狼",
+      "group": "",
+      "duration": 230.4,
+      "audio": "audio/local-e1802f6cf5ccafa99f8f9b52.mp3",
+      "analysis": "analysis/local-e1802f6cf5ccafa99f8f9b52.json",
+      "lyrics": "lyrics/local-e1802f6cf5ccafa99f8f9b52.lrc"
+    },
+    {
+      "id": "local-86bda48160118801c810fe16",
+      "title": "一个多情又无情的人",
+      "artist": "花姐",
+      "group": "",
+      "duration": 194.142041,
+      "audio": "audio/local-86bda48160118801c810fe16.mp3",
+      "analysis": "analysis/local-86bda48160118801c810fe16.json",
+      "lyrics": "lyrics/local-86bda48160118801c810fe16.lrc"
+    },
+    {
+      "id": "local-aba465506506bd29e13df5a2",
+      "title": "亲爱的小孩",
+      "artist": "苏芮",
+      "group": "",
+      "duration": 263.235918,
+      "audio": "audio/local-aba465506506bd29e13df5a2.mp3",
+      "analysis": "analysis/local-aba465506506bd29e13df5a2.json",
+      "cover": "covers/local-aba465506506bd29e13df5a2.webp",
+      "lyrics": "lyrics/local-aba465506506bd29e13df5a2.lrc"
+    },
+    {
+      "id": "local-c0dd573816c24a158247237d",
+      "title": "曾经的你",
+      "artist": "许巍",
+      "group": "",
+      "duration": 261.459592,
+      "audio": "audio/local-c0dd573816c24a158247237d.mp3",
+      "analysis": "analysis/local-c0dd573816c24a158247237d.json",
+      "lyrics": "lyrics/local-c0dd573816c24a158247237d.lrc"
+    },
+    {
+      "id": "local-49546bac7ba86bc44b879628",
+      "title": "太想念",
+      "artist": "豆包",
+      "group": "",
+      "duration": 230.60898,
+      "audio": "audio/local-49546bac7ba86bc44b879628.mp3",
+      "analysis": "analysis/local-49546bac7ba86bc44b879628.json",
+      "lyrics": "lyrics/local-49546bac7ba86bc44b879628.lrc"
+    },
+    {
+      "id": "local-37cd52ae5c4eb9dcb90b88d3",
+      "title": "我是一只小小鸟",
+      "artist": "赵传",
+      "group": "",
+      "duration": 281.260408,
+      "audio": "audio/local-37cd52ae5c4eb9dcb90b88d3.mp3",
+      "analysis": "analysis/local-37cd52ae5c4eb9dcb90b88d3.json",
+      "lyrics": "lyrics/local-37cd52ae5c4eb9dcb90b88d3.lrc"
+    },
+    {
+      "id": "local-b7904a15d4f8119203f589b2",
+      "title": "送你一朵小红花",
+      "artist": "赵英俊",
+      "group": "",
+      "duration": 232.542041,
+      "audio": "audio/local-b7904a15d4f8119203f589b2.mp3",
+      "analysis": "analysis/local-b7904a15d4f8119203f589b2.json",
+      "lyrics": "lyrics/local-b7904a15d4f8119203f589b2.lrc"
+    },
+    {
+      "id": "local-ac458b5ee405725fb136296b",
+      "title": "我们的时光",
+      "artist": "赵雷",
+      "group": "",
+      "duration": 270.785306,
+      "audio": "audio/local-ac458b5ee405725fb136296b.mp3",
+      "analysis": "analysis/local-ac458b5ee405725fb136296b.json",
+      "lyrics": "lyrics/local-ac458b5ee405725fb136296b.lrc"
+    },
+    {
+      "id": "local-d1317c6443c9d650a1b02f00",
+      "title": "画(新编版)",
+      "artist": "赵雷",
+      "group": "",
+      "duration": 228.493061,
+      "audio": "audio/local-d1317c6443c9d650a1b02f00.mp3",
+      "analysis": "analysis/local-d1317c6443c9d650a1b02f00.json",
+      "lyrics": "lyrics/local-d1317c6443c9d650a1b02f00.lrc"
+    },
+    {
+      "id": "local-c5256f882cd1d715a65b9733",
+      "title": "碎银几两",
+      "artist": "轩东",
+      "group": "",
+      "duration": 242.12898,
+      "audio": "audio/local-c5256f882cd1d715a65b9733.mp3",
+      "analysis": "analysis/local-c5256f882cd1d715a65b9733.json",
+      "lyrics": "lyrics/local-c5256f882cd1d715a65b9733.lrc"
+    },
+    {
+      "id": "local-ca6df6ab01eb747d85afd0ce",
+      "title": "十一年",
+      "artist": "邱永传",
+      "group": "",
+      "duration": 255.007347,
+      "audio": "audio/local-ca6df6ab01eb747d85afd0ce.mp3",
+      "analysis": "analysis/local-ca6df6ab01eb747d85afd0ce.json",
+      "lyrics": "lyrics/local-ca6df6ab01eb747d85afd0ce.lrc"
+    },
+    {
+      "id": "local-b1d1a20000d89c2c30f9012a",
+      "title": "中产阶级",
+      "artist": "郑智化",
+      "group": "",
+      "duration": 183.849796,
+      "audio": "audio/local-b1d1a20000d89c2c30f9012a.mp3",
+      "analysis": "analysis/local-b1d1a20000d89c2c30f9012a.json",
+      "lyrics": "lyrics/local-b1d1a20000d89c2c30f9012a.lrc"
+    },
+    {
+      "id": "local-ad0332d64f6906dc50b64ef8",
+      "title": "星星点灯(Live)",
+      "artist": "郑智化",
+      "group": "",
+      "duration": 269.740408,
+      "audio": "audio/local-ad0332d64f6906dc50b64ef8.mp3",
+      "analysis": "analysis/local-ad0332d64f6906dc50b64ef8.json",
+      "lyrics": "lyrics/local-ad0332d64f6906dc50b64ef8.lrc"
+    },
+    {
+      "id": "local-e32cea6972b5bb908ab734a0",
+      "title": "水手",
+      "artist": "郑智化",
+      "group": "",
+      "duration": 297.926531,
+      "audio": "audio/local-e32cea6972b5bb908ab734a0.mp3",
+      "analysis": "analysis/local-e32cea6972b5bb908ab734a0.json",
+      "lyrics": "lyrics/local-e32cea6972b5bb908ab734a0.lrc"
+    },
+    {
+      "id": "local-d196c70271be549ece69ea3c",
+      "title": "游戏人间",
+      "artist": "郑智化",
+      "group": "",
+      "duration": 274.050612,
+      "audio": "audio/local-d196c70271be549ece69ea3c.mp3",
+      "analysis": "analysis/local-d196c70271be549ece69ea3c.json",
+      "lyrics": "lyrics/local-d196c70271be549ece69ea3c.lrc"
+    },
+    {
+      "id": "local-0110910ae7a9ee9c92af0d70",
+      "title": "最远的你是我最近的爱",
+      "artist": "金润吉",
+      "group": "",
+      "duration": 274.050612,
+      "audio": "audio/local-0110910ae7a9ee9c92af0d70.mp3",
+      "analysis": "analysis/local-0110910ae7a9ee9c92af0d70.json",
+      "lyrics": "lyrics/local-0110910ae7a9ee9c92af0d70.lrc"
+    },
+    {
+      "id": "local-0e88b3a3f7e9267da735e5a5",
+      "title": "苹果香",
+      "artist": "阿鲁阿卓",
+      "group": "",
+      "duration": 232.489796,
+      "audio": "audio/local-0e88b3a3f7e9267da735e5a5.mp3",
+      "analysis": "analysis/local-0e88b3a3f7e9267da735e5a5.json",
+      "lyrics": "lyrics/local-0e88b3a3f7e9267da735e5a5.lrc"
+    },
+    {
+      "id": "local-f7154290d9e7620cd0907c01",
+      "title": "无地自容",
+      "artist": "黑豹乐队",
+      "group": "",
+      "duration": 338.729796,
+      "audio": "audio/local-f7154290d9e7620cd0907c01.mp3",
+      "analysis": "analysis/local-f7154290d9e7620cd0907c01.json",
+      "lyrics": "lyrics/local-f7154290d9e7620cd0907c01.lrc"
+    },
+    {
+      "id": "local-7e2d314a839fe8236a43c5c0",
+      "title": "Nuvole Bianche",
+      "artist": "Ludovico Einaudi",
+      "group": "",
+      "duration": 381.257125,
+      "audio": "audio/local-7e2d314a839fe8236a43c5c0.mp3",
+      "analysis": "analysis/local-7e2d314a839fe8236a43c5c0.json"
     }
   ]
 }
