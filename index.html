@@ -1,14 +1,37 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#0b0c16">
-    <title>我的音乐库</title>
-    <script type="module" crossorigin src="./assets/index-DrFpiOCp.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-AMxtBtmK.css">
-  </head>
-  <body>
-    <div id="app"></div>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="乔帮主的音乐世界。去听歌，或者跟着简谱练口琴。">
+  <meta name="theme-color" content="#17283b">
+  <title>乔帮主的音乐世界</title>
+  <link rel="stylesheet" href="/home-assets/base.css">
+  <link rel="stylesheet" href="/home-assets/home.css">
+  <script>
+    // Preserve links shared before the two pages had separate paths.
+    const destination = new URL(location.href);
+    if (destination.searchParams.has('practice')) {
+      destination.pathname = '/practice/';
+      destination.searchParams.delete('practice');
+      location.replace(destination);
+    } else if (['bangzhu', 'yanzi', 'groups'].some(key => destination.searchParams.has(key))) {
+      destination.pathname = '/listen/';
+      location.replace(destination);
+    }
+  </script>
+</head>
+<body class="home-page">
+  <img class="home-scene" src="/home-assets/blue-hour-lake.webp" alt="" fetchpriority="high">
+  <main class="home">
+    <div class="home-copy">
+      <p class="welcome">欢迎来到乔帮主的音乐世界</p>
+      <h1><span>允许跑调，</span><span>禁止扫兴。</span></h1>
+      <nav class="entry-points" aria-label="选择音乐空间">
+        <a class="entry entry-primary" href="/listen/">去听歌 <span aria-hidden="true">→</span></a>
+        <a class="entry entry-secondary" href="/practice/">练口琴 <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </main>
+</body>
 </html>
